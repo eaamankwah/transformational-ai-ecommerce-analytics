@@ -1,16 +1,16 @@
-# Transformational AI: Analyzing Ecommerce Large Datasets for Machine Learning
+# Transformational AI: Analyzing Amazon Ecommerce Large Datasets for Machine Learning
 
 [![Python](https://img.shields.io/badge/Python-3.10.13-blue.svg)](https://www.python.org/downloads/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-6.5.6-orange.svg)](https://jupyter.org/)
 [![License](https://img.shields.io/badge/License-Educational-green.svg)](https://www.udacity.com)
 
-## 📋 Project Overview
+## Project Overview
 
 This project is part of the Udacity AI Programming with Python Nanodegree program, focusing on data transformation, analysis, and visualization using real-world Amazon Reviews datasets. As a data scientist at Transformational AI, this project demonstrates proficiency in working with large-scale ecommerce data to prepare datasets for machine learning applications.
 
 The project leverages the Amazon Reviews 2023 dataset (Electronics category) from Hugging Face to perform comprehensive data analysis, cleaning, and visualization, ultimately preparing high-quality datasets for ML model training and customer satisfaction analysis.
 
-## 🎯 Learning Objectives
+## Learning Objectives
 
 - Work with large datasets using Python virtual environments and Jupyter Notebooks
 - Master pandas DataFrames for data manipulation and transformation
@@ -19,17 +19,43 @@ The project leverages the Amazon Reviews 2023 dataset (Electronics category) fro
 - Export cleaned data in multiple formats (CSV and Parquet) for ML pipelines
 - Apply Python programming fundamentals in a professional data science context
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
-├── Udacity_-_PCEP_Project.ipynb    # Main Jupyter notebook
-├── top_products.csv                # Cleaned dataset (CSV format)
-├── top_products.parquet            # Cleaned dataset (Parquet format)
-├── user_inputs.txt                 # Reflection question answers
-└── README.md                       # Project documentation
+amazon-reviews-etl/
+├── data/
+│   ├── ecommerce.db
+│   ├── products.csv
+│   ├── products.feather
+│   ├── products.json
+│   ├── products.parquet
+│   ├── products.pkl
+│   ├── products_columns.json
+│   ├── products_compressed.feather
+│   ├── products_index.json
+│   ├── products_split.json
+│   ├── products_values.json
+│   ├── top_products.csv
+│   └── top_products.parquet
+├── notebooks/
+│   ├── PCEP_Project.ipynb
+│   └── PCEP_Project.html
+├── outputs/
+│   ├── final_architecture.png
+│   └── product_clustering_analysis.png
+├── reports/
+│   ├── amazon_reviews_data_analysis_report_final.pdf
+│   └── user_inputs.txt
+├── src/
+│   ├── amazon_reviews_pipeline.py     # Main Amazon Reviews 2023 ETL & EDA script
+│   └── data_formats_benchmark.py      # Multi-format serialization & size comparison script
+├── .gitignore
+├── README.md
+└── requirements.txt
+
 ```
 
-## 🔧 Technologies & Dependencies
+## Technologies & Dependencies
 
 ### Core Libraries
 - **Python** 3.10.13
@@ -47,7 +73,7 @@ The project leverages the Amazon Reviews 2023 dataset (Electronics category) fro
 ### Data Storage
 - **pyarrow** 17.0.0 - Efficient columnar data formats (Parquet)
 
-## 📦 Installation
+## Installation
 
 ### Prerequisites
 Ensure you have Python 3.10+ installed on your system.
@@ -73,9 +99,9 @@ jupyter notebook
 ```
 
 5. **Open the project notebook**
-Navigate to `Udacity_-_PCEP_Project.ipynb` in the Jupyter interface.
+Navigate to `notebooks/PCEP_Project.ipynb` in the Jupyter interface.
 
-## 📊 Data Sources
+## Data Sources
 
 This project utilizes two primary datasets from the Amazon Reviews 2023 collection:
 
@@ -89,7 +115,7 @@ This project utilizes two primary datasets from the Amazon Reviews 2023 collecti
    - Category: Electronics
    - Features: main_category, title, average_rating, rating_number, price, features, description, store, categories
 
-## 🏗️ Architecture
+## Architecture
 
 ### Data Science Workflow
 
@@ -202,7 +228,7 @@ The data science pipeline follows a systematic approach:
 4. **Visualization Layer** - matplotlib/seaborn for insights generation
 5. **Export Layer** - Multi-format output for downstream consumers
 
-## 🚀 Project Workflow
+## Project Workflow
 
 ### Part 1: Environment Setup
 - Configure Jupyter Notebook environment
@@ -241,7 +267,7 @@ The data science pipeline follows a systematic approach:
 - Develop dashboards with filtered views for stakeholder presentations
 - Identify trends in highly-rated products and pricing patterns
 
-## 📈 Key Features & Analyses
+## Key Features & Analyses
 
 ### Data Cleaning Criteria
 The project filters products based on these parameters:
@@ -256,7 +282,7 @@ The project filters products based on these parameters:
 3. **Combined Distribution Dashboard** - Multi-faceted view of product performance
 4. **Filtered Analytics** - Focused insights on premium product segments
 
-## 💡 Insights & Findings
+## Insights & Findings
 
 The project addresses several business-critical questions:
 
@@ -266,7 +292,7 @@ The project addresses several business-critical questions:
 4. **Price-Rating Trends** - Analysis reveals correlations between product pricing and customer satisfaction
 5. **Top Product Identification** - Enables ML teams to focus on high-performing product categories
 
-## 📝 Reflection Questions
+## Reflection Questions
 
 The project includes 7 comprehensive reflection questions covering:
 - Data structure and organization
@@ -279,7 +305,11 @@ The project includes 7 comprehensive reflection questions covering:
 
 Answers are documented in `user_inputs.txt`.
 
-## 🎓 PCEP Exam Alignment
+## Project Report Link
+
+A full write-up of the methodology, results framing and business value is available in [Amazon Reviews ETL Report](reports/amazon_reviews_data_analysis_report_final.pdf).
+
+## PCEP Exam Alignment
 
 This project reinforces key concepts for the Python Certified Entry-Level Programmer (PCEP) certification:
 
@@ -290,7 +320,7 @@ This project reinforces key concepts for the Python Certified Entry-Level Progra
 - File operations (reading/writing CSV and Parquet)
 - Working with libraries and packages
 
-## 📚 References
+## References
 
 ### Educational Program
 [1] Udacity. (2024). AI Programming with Python Nanodegree Program. [Course Link](https://www.udacity.com/course/ai-programming-python-nanodegree--nd089)
@@ -314,7 +344,7 @@ This project reinforces key concepts for the Python Certified Entry-Level Progra
 
 [9] Hugging Face. (2024). [Datasets Library Documentation](https://huggingface.co/docs/datasets/)
 
-## 🏆 Project Outcomes
+## Project Outcomes
 
 Upon completion, this project delivers:
 
@@ -325,7 +355,7 @@ Upon completion, this project delivers:
 - ✅ Professional data analysis documentation
 - ✅ PCEP exam preparation through practical application
 
-## 🎯 Use Cases
+## Use Cases
 
 This project's outputs support multiple organizational needs:
 
@@ -334,7 +364,7 @@ This project's outputs support multiple organizational needs:
 3. **Executive Team** - High-level dashboards for strategic decision-making
 4. **Product Team** - Customer sentiment analysis and product improvement opportunities
 
-## 📥 Deliverables
+## Deliverables
 
 The following files should be present in your project directory:
 
@@ -343,19 +373,19 @@ The following files should be present in your project directory:
 - ✅ `top_products.csv` dataset (CSV format)
 - ✅ `top_products.parquet` dataset (Parquet format)
 
-## 🤝 Contributing
+## Contributing
 
 This is an educational project for the Udacity AI Programming with Python Nanodegree. While it's primarily for learning purposes, suggestions and feedback are welcome for educational improvement.
 
-## 📄 License
+## License
 
 This project is created for educational purposes as part of the Udacity AI Programming with Python Nanodegree program.
 
-## 👨‍💻 Author
+# Author
 
-Created as part of the Udacity AI Programming with Python Nanodegree - PCEP Project
+**Edward Amankwah**
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **Udacity** - For providing the comprehensive AI Programming with Python curriculum
 - **McAuley Lab** - For making the Amazon Reviews 2023 dataset publicly available
@@ -366,7 +396,7 @@ Created as part of the Udacity AI Programming with Python Nanodegree - PCEP Proj
 
 **Note**: All URLs and references were verified as of February 2026. For the most current documentation and library versions, please refer to the official project websites and repositories.
 
-## 🚀 Next Steps
+## Next Steps
 
 After completing this project, consider:
 
@@ -379,4 +409,4 @@ After completing this project, consider:
 
 ---
 
-**Happy Data Science! 📊✨**
+**Happy Data Science! **
